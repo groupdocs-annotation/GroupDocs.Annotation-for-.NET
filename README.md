@@ -54,7 +54,7 @@ Directory | Description
 
 ## Develop & Deploy GroupDocs.Annotation Anywhere
 
-**Frameworks:** NET Standard 2.0, .NET Framework 2.0 or higher, .NET Core 2.0 or higher, Mono Framework 1.2 or higher\
+**Frameworks:** .NET Framework 4.6.2 and 4.8, .NET 6, .NET 8, .NET 10\
 **Operating Systems:** Linux, Mac OS X, Windows Desktop (x86 & x64), Windows Server (x86 & x64), Windows Azure\
 **Development Environments:** Microsoft Visual Studio, Xamarin.Android, Xamarin.IOS, Xamarin.Mac, MonoDevelop
 

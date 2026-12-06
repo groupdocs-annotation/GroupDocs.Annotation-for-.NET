@@ -97,6 +97,10 @@ namespace GroupDocs.Annotation.Examples.CSharp
             LoadPasswordProtectedDocuments.Run();
             #endregion
 
+            #region Load document as the specified file type
+            LoadDocumentWithFileType.Run();
+            #endregion
+
             #region External resources (remote images, style sheets, linked files)
             SkipExternalResources.Run();
             AllowTrustedExternalResources.Run();
