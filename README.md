@@ -4,6 +4,9 @@
 
 GroupDocs.Annotation for .NET is a lightweight, yet powerful .NET library that seamlessly [integrates document annotation features](https://products.groupdocs.com/annotation/net) into your .NET applications. Apply graphic, text and watermark annotations on Office, OpenOffice, PDF documents as well as images & CAD drawings with simplest object model.
 
+> **Use it from AI agents.** [GroupDocs.Annotation MCP Server](https://products.groupdocs.com/annotation/mcp/)
+> exposes this library to Claude, Cursor and GitHub Copilot as local tools: `dnx GroupDocs.Annotation.Mcp --yes`.
+
 <p align="center">
   <a title="Download complete GroupDocs.Annotation for .NET source code" href="https://github.com/groupdocs-annotation/GroupDocs.Annotation-for-.NET/archive/master.zip">
 	<img src="https://raw.github.com/AsposeExamples/java-examples-dashboard/master/images/downloadZip-Button-Large.png" />
